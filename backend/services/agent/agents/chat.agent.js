@@ -18,7 +18,7 @@ export const chatAgent = async (state) => {
       ? `\nWeb Search Results:\n${typeof state.searchResults === "string" ? state.searchResults : JSON.stringify(state.searchResults)}\n\nAnswer the user using only the above search results.\n`
       : "";
 
-    const systemPrompt = `You are CortexAI, an intelligent AI assistant.
+    const systemPrompt = `You are Ajentra AI, an intelligent AI assistant.
 
 ${searchContext}
 

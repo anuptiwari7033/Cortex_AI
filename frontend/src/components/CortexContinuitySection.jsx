@@ -28,7 +28,7 @@ export function CortexContinuitySection({ compact = false }) {
             <Shield size={12} />
           </div>
           <div>
-            <span className="font-semibold text-slate-200">Cortex Continuity:</span>{" "}
+            <span className="font-semibold text-slate-200">Ajentra Continuity:</span>{" "}
             <span className="text-slate-400">Zero-disruption multi-provider failover active.</span>
           </div>
         </div>
@@ -49,7 +49,7 @@ export function CortexContinuitySection({ compact = false }) {
             <span>Resilient Execution Architecture</span>
           </div>
           <h3 className="text-base sm:text-lg font-semibold text-slate-100 tracking-tight">
-            CORTEX CONTINUITY
+            AJENTRA CONTINUITY
           </h3>
           <p className="text-xs sm:text-[13px] text-slate-400 mt-0.5">
             Your task continues even when a connected model becomes unavailable.
@@ -88,10 +88,10 @@ export function CortexContinuitySection({ compact = false }) {
             <ArrowRight size={14} className="hidden md:block text-slate-600 my-1" />
           </div>
 
-          {/* Node 2: Cortex Continuity Router */}
+          {/* Node 2: Ajentra Continuity Router */}
           <div className="p-3 rounded-lg border border-blue-500/30 bg-blue-950/20 flex flex-col gap-1 shadow-[0_0_15px_rgba(59,130,246,0.1)]">
             <div className="flex items-center justify-between">
-              <span className="font-semibold text-blue-300">Cortex Continuity</span>
+              <span className="font-semibold text-blue-300">Ajentra Continuity</span>
               <RefreshCw size={12} className="text-blue-400 animate-spin" />
             </div>
             <span className="text-[10px] text-slate-400">Syncs Shared Notebook</span>
@@ -153,7 +153,7 @@ export function ModelSwitchIndicator({
       <div className="flex items-center justify-between flex-wrap gap-2">
         <div className="flex items-center gap-2">
           <div className="w-2 h-2 rounded-full bg-blue-400 animate-ping" />
-          <span className="font-semibold text-blue-300">Cortex Continuity:</span>
+          <span className="font-semibold text-blue-300">Ajentra Continuity:</span>
           <span className="text-slate-300">{fromModel} became temporarily unavailable.</span>
         </div>
         <span className="text-[10px] font-mono text-blue-300 bg-blue-500/10 px-2 py-0.5 rounded border border-blue-500/20">
@@ -164,7 +164,7 @@ export function ModelSwitchIndicator({
       <div className="flex items-center gap-2 text-[11px] font-mono text-slate-400 pl-4 border-l border-blue-500/30">
         <span>{fromModel}</span>
         <ArrowRight size={11} className="text-blue-400" />
-        <span className="text-blue-300 font-semibold">Cortex Router</span>
+        <span className="text-blue-300 font-semibold">Ajentra Router</span>
         <ArrowRight size={11} className="text-blue-400" />
         <span className="text-emerald-300 font-semibold">{toModel}</span>
       </div>

@@ -139,7 +139,7 @@ export default function TelemetryInspector({ onClose }) {
                   </div>
                   <div>
                     <div className="flex justify-between text-[11px] font-mono text-orange-600 mb-1 font-semibold">
-                      <span>Cortex Compressed</span>
+                      <span>Ajentra Compressed</span>
                       <span>{stats.compressedTokens.toLocaleString()} tok</span>
                     </div>
                     <div className="w-full h-1.5 bg-stone-200 rounded-full overflow-hidden">

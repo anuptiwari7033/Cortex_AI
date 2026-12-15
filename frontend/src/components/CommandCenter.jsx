@@ -282,10 +282,10 @@ export default function CommandCenter({ onViewInsights }) {
               <div className="text-center space-y-2 max-w-xl">
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-50 border border-orange-200 text-orange-600 text-[11px] font-mono font-semibold tracking-wider uppercase shadow-2xs">
                   <Terminal size={12} />
-                  <span>CORTEX COMMAND CENTER</span>
+                  <span>AJENTRA COMMAND CENTER</span>
                 </div>
                 <h1 className="text-2xl sm:text-3xl font-semibold text-slate-900 tracking-tight">
-                  What do you want CortexAI to solve?
+                  What do you want Ajentra AI to solve?
                 </h1>
                 <p className="text-xs sm:text-[13px] text-slate-500 leading-relaxed">
                   Autonomous Multi-Model Routing across Claude 3.7, DeepSeek V3, and Groq Llama with minimal token spend.

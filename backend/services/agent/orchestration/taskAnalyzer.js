@@ -261,7 +261,7 @@ export const analyzeTask = async ({
     const { llm, modelName, provider } = await getModelWithMeta("taskAnalyzer");
     const agentsDescription = getAgentsPromptDescription();
 
-    const systemPrompt = `You are the CortexAI Intelligent Task Analyzer & Orchestration Architect.
+    const systemPrompt = `You are the Ajentra AI Intelligent Task Analyzer & Orchestration Architect.
 Your role is to analyze the user's task and determine the optimal multi-agent execution strategy.
 
 Available Specialized Agents:

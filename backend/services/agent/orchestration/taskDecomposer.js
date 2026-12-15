@@ -53,7 +53,7 @@ export const shouldStopDecomposition = (task, depth, complexityResult) => {
 export const decomposeSubtask = async (task, context = {}) => {
   const { llm, modelName, provider } = await getModelWithMeta("taskAnalyzer");
 
-  const systemPrompt = `You are CortexAI Recursive Task Decomposer.
+  const systemPrompt = `You are Ajentra AI Recursive Task Decomposer.
 Your objective is to break down a complex subtask into 2 to 3 smaller, highly focused, actionable atomic child subtasks.
 
 Rules:

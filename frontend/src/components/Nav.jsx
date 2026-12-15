@@ -60,7 +60,7 @@ export default function Nav({ onToggleInspector, isInspectorOpen, onExecute }) {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `cortex_run_${selectedConversation?._id || "session"}.json`;
+    a.download = `ajentra_run_${selectedConversation?._id || "session"}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };

@@ -169,11 +169,11 @@ export default function NavigationSidebar({
         }`}
       >
         <div>
-          {/* Header Logo & Identity - Pure Text CortexAI */}
+          {/* Header Logo & Identity - Pure Text Ajentra AI */}
           <div className="flex items-center justify-between px-4 py-3.5 border-b border-stone-200/80">
             <div className="flex items-center">
               <span className="text-lg font-semibold text-slate-900 tracking-tight font-sans">
-                CortexAI
+                Ajentra AI
               </span>
             </div>
 

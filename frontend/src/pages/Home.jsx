@@ -128,7 +128,7 @@ function Home() {
             {/* Header */}
             <div className="flex flex-col gap-2 text-center">
               <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
-                CortexAI
+                Ajentra AI
               </h2>
               <p className="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">
                 Provider-independent adaptive AI platform. Autonomous routing across models with zero disruption and minimal token spend.

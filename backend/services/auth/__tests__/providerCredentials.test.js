@@ -2,7 +2,7 @@ import { encryptKey, decryptKey, maskKey } from "../utils/crypto.js";
 import { validateProviderApiKey } from "../utils/providerValidator.js";
 
 console.log("==================================================");
-console.log("🧪 Running CortexAI Phase 1: Secure Model Configuration & BYOK Test Suite");
+console.log("🧪 Running Ajentra AI Phase 1: Secure Model Configuration & BYOK Test Suite");
 console.log("==================================================");
 
 let totalTests = 0;

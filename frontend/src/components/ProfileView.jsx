@@ -95,7 +95,7 @@ export default function ProfileView() {
           </div>
           <div>
             <h2 className="text-base sm:text-lg font-bold text-stone-900 tracking-tight uppercase">
-              {userData?.name || "CortexAI User"}
+              {userData?.name || "Ajentra AI User"}
             </h2>
             <div className="text-xs text-stone-500 mt-0.5">{userData?.email || "Authenticated User"}</div>
             <div className="flex items-center gap-2 mt-2">

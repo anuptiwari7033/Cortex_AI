@@ -28,7 +28,7 @@ export const buildContinuationContext = (taskNode, sharedMemory, failureReason =
     : "✓ Initial decomposition and task scoping completed.";
 
   return `
-[CORTEX CONTINUITY CHECKPOINT]
+[AJENTRA CONTINUITY CHECKPOINT]
 =========================================
 TASK OBJECTIVE:
 ${taskNode.description || taskNode.name}
@@ -56,7 +56,7 @@ ${failureReason}
  * @returns {Array<HumanMessage|SystemMessage>|string} Provider-formatted messages
  */
 export const adaptPromptForProvider = (provider = "groq", taskPrompt = "", continuationContext = "", systemInstructions = "") => {
-  const baseSystem = systemInstructions || "You are CortexAI Autonomous Multi-Provider Agent. Solve the assigned task thoroughly.";
+  const baseSystem = systemInstructions || "You are Ajentra AI Autonomous Multi-Provider Agent. Solve the assigned task thoroughly.";
   const combinedPrompt = `${continuationContext}\n\nTask Instructions:\n${taskPrompt}`;
 
   return [
@@ -113,7 +113,7 @@ export const executeCortexContinuityFailover = async ({
   });
 
   if (!routerResult.hasCompatibleModel || !routerResult.selectedModel) {
-    const safeErrorMsg = `Cortex could not continue this task because no connected model currently supports the remaining requirements. Please connect an additional provider key (e.g. Gemini, Groq, Claude, OpenAI).`;
+    const safeErrorMsg = `Ajentra AI could not continue this task because no connected model currently supports the remaining requirements. Please connect an additional provider key (e.g. Gemini, Groq, Claude, OpenAI).`;
     
     console.error(`[CORTEX CONTINUITY] No compatible replacement model available for task "${taskNode.name}".`);
 
@@ -168,7 +168,7 @@ export const executeCortexContinuityFailover = async ({
     replacementModel.provider,
     taskNode.description || state.prompt,
     continuationContext,
-    `You are CortexAI ${taskNode.selectedAgent || "Reasoning"} Agent. Deliver a verified, complete response.`
+    `You are Ajentra AI ${taskNode.selectedAgent || "Reasoning"} Agent. Deliver a verified, complete response.`
   );
 
   // 7. Instantiate replacement model client & execute

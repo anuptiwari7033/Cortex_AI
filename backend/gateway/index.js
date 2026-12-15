@@ -1,7 +1,6 @@
+import "dotenv/config"
 import express from "express"
-import dotenv from "dotenv"
 import proxy from "express-http-proxy"
-dotenv.config()
 import cors from "cors"
 import cookieParser from "cookie-parser"
 import { getCurrentUser } from "./controllers/user.controller.js"

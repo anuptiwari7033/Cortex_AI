@@ -6,7 +6,7 @@ import {
 } from "../orchestration/sharedMemory.js";
 
 console.log("==================================================");
-console.log("🧪 Running CortexAI Shared Incremental Memory Test Suite");
+console.log("🧪 Running Ajentra AI Shared Incremental Memory Test Suite");
 console.log("==================================================");
 
 let passedTests = 0;

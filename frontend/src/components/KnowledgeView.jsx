@@ -21,7 +21,7 @@ export default function KnowledgeView() {
       id: 1,
       type: "PDF Report",
       title: "Automated Architecture & Model Routing Specification",
-      filename: "cortex_spec.pdf",
+      filename: "ajentra_spec.pdf",
       date: "Recent",
       size: "240 KB"
     },
@@ -36,8 +36,8 @@ export default function KnowledgeView() {
     {
       id: 3,
       type: "Presentation",
-      title: "CortexAI Dynamic Multi-Agent Benchmarks Deck",
-      filename: "cortex_benchmarks.pptx",
+      title: "Ajentra AI Dynamic Multi-Agent Benchmarks Deck",
+      filename: "ajentra_benchmarks.pptx",
       date: "Recent",
       size: "1.2 MB"
     }

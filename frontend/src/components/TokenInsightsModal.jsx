@@ -241,11 +241,11 @@ export function TokenInsightsModal({ open, onClose, activeMetrics = null }) {
                       </div>
                     </div>
 
-                    {/* CortexAI Context Bar */}
+                    {/* Ajentra AI Context Bar */}
                     <div>
                       <div className="flex justify-between text-[11px] text-slate-400 mb-1">
                         <span className="text-slate-200 font-medium flex items-center gap-1">
-                          <Zap size={11} className="text-indigo-400" /> CortexAI Context (Selective + Memory)
+                          <Zap size={11} className="text-indigo-400" /> Ajentra AI Context (Selective + Memory)
                         </span>
                         <span className="font-mono text-emerald-400 font-semibold">
                           {telemetry.cortexContext > 0
@@ -269,7 +269,7 @@ export function TokenInsightsModal({ open, onClose, activeMetrics = null }) {
                 <div className="space-y-2.5">
                   <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
                     <Info size={13} className="text-indigo-400" />
-                    How CortexAI Achieves Token Efficiency
+                    How Ajentra AI Achieves Token Efficiency
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">

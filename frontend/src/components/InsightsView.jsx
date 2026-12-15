@@ -113,7 +113,7 @@ export default function InsightsView() {
             <span>Context Optimization Telemetry</span>
           </div>
           <h1 className="text-xl sm:text-2xl font-bold text-stone-900 tracking-tight">
-            Cortex Insights & Telemetry
+            Ajentra Insights & Telemetry
           </h1>
           <p className="text-xs sm:text-[13px] text-stone-600 mt-1 max-w-xl leading-relaxed">
             Real telemetry measuring context avoidance, Shared Notebook reuse, and prompt footprint minimization.
@@ -203,10 +203,10 @@ export default function InsightsView() {
             </div>
           </div>
 
-          {/* Bar 2: Cortex Context */}
+          {/* Bar 2: Ajentra Context */}
           <div className="space-y-1">
             <div className="flex justify-between text-[11px] text-stone-700 font-medium">
-              <span className="font-mono text-orange-700 font-semibold">CORTEX CONTEXT (Shared Notebook)</span>
+              <span className="font-mono text-orange-700 font-semibold">AJENTRA CONTEXT (Shared Notebook)</span>
               <span className="font-mono text-orange-600 font-bold">{cortexBarPercent.toFixed(1)}%</span>
             </div>
             <div className="h-3.5 w-full rounded-full bg-orange-100/60 overflow-hidden border border-orange-200/60">
@@ -219,11 +219,11 @@ export default function InsightsView() {
         </div>
 
         <div className="pt-2 text-[11px] text-stone-600 leading-relaxed">
-          Cortex does not repeatedly send the entire conversation history to every connected model. It selectively transfers relevant state through <strong>Shared Notebook memory</strong>, avoiding redundant token spend.
+          Ajentra AI does not repeatedly send the entire conversation history to every connected model. It selectively transfers relevant state through <strong>Shared Notebook memory</strong>, avoiding redundant token spend.
         </div>
       </div>
 
-      {/* Expandable Section: How Cortex Saved Tokens */}
+      {/* Expandable Section: How Ajentra Saved Tokens */}
       <div className="my-6 border border-stone-200 rounded-2xl bg-white shadow-xs overflow-hidden">
         <button
           onClick={() => setShowHowSaved(!showHowSaved)}
@@ -231,7 +231,7 @@ export default function InsightsView() {
         >
           <div className="flex items-center gap-2">
             <Sparkles size={14} className="text-orange-600" />
-            <span>How Cortex saves tokens</span>
+            <span>How Ajentra saves tokens</span>
           </div>
           {showHowSaved ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
         </button>

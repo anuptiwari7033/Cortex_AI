@@ -10,7 +10,7 @@ import {
 } from "../orchestration/responseValidator.js";
 
 console.log("==================================================");
-console.log("🧪 Running CortexAI Adaptive Response Policy Engine Test Suite");
+console.log("🧪 Running Ajentra AI Adaptive Response Policy Engine Test Suite");
 console.log("==================================================");
 
 let passedTests = 0;

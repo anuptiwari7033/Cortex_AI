@@ -24,7 +24,7 @@ const parsePptJsonSafely = (text, fallbackTopic) => {
 
   return {
     title: fallbackTopic.length > 40 ? `${fallbackTopic.substring(0, 37)}...` : fallbackTopic,
-    subtitle: "Strategic Presentation by CortexAI",
+    subtitle: "Strategic Presentation by Ajentra AI",
     slides: [
       {
         title: "Executive Summary",
@@ -117,7 +117,7 @@ ${state.prompt}`;
       aiResponse: `# 📊 PowerPoint Presentation Generated
 
 **${data.title}**  
-*${data.subtitle || "Created with CortexAI"}*
+*${data.subtitle || "Created with Ajentra AI"}*
 
 ---
 

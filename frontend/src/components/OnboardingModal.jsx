@@ -149,7 +149,7 @@ export default function OnboardingModal({ open, onClose, onCompleted }) {
                 Connect Your AI Models
               </h2>
               <p className="text-xs sm:text-[13px] text-stone-500 mt-1 leading-relaxed">
-                Connect your own AI providers to power CortexAI. Your credentials are securely encrypted and remain under your control.
+                Connect your own AI providers to power Ajentra AI. Your credentials are securely encrypted and remain under your control.
               </p>
             </div>
             <button

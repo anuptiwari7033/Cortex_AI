@@ -22,7 +22,7 @@ export const analysisAgent = async (state, subtask = {}) => {
     const context = subtask.context || (state.searchResults ? JSON.stringify(state.searchResults) : "");
     const subtaskPrompt = subtask.description || state.prompt;
 
-    const systemPrompt = `You are CortexAI Deep Analysis Agent, an expert in analytical reasoning, financial analysis, technical evaluation, and data interpretation.
+    const systemPrompt = `You are Ajentra AI Deep Analysis Agent, an expert in analytical reasoning, financial analysis, technical evaluation, and data interpretation.
 
 Guidelines:
 - Deliver precise, structured analytical assessments.

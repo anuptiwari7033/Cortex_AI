@@ -131,7 +131,7 @@ export const MODEL_REGISTRY = [
     provider: "groq",
     name: "GPT-OSS 120B (Groq)",
     modelIdentifier: "openai/gpt-oss-120b",
-    description: "High-throughput open reasoning model powering default Cortex fast orchestration",
+    description: "High-throughput open reasoning model powering default Ajentra AI fast orchestration",
     capabilities: ["reasoning", "analysis", "general", "fast"],
     reasoningScore: 88,
     codingScore: 84,

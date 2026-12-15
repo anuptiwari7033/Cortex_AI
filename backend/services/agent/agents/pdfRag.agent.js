@@ -74,7 +74,7 @@ export const pdfRag = async (state) => {
 
     const { llm, modelName, provider } = await getModelWithMeta("pdfRag");
     const messages = [
-      new SystemMessage(`You are CortexAI PDF Assistant.
+      new SystemMessage(`You are Ajentra AI PDF Assistant.
 Rules:
 - Answer accurately based on the provided PDF context.
 - If the answer is not present in the context, clearly state: "I couldn't find this information in the uploaded PDF."

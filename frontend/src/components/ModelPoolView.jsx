@@ -51,7 +51,7 @@ export default function ModelPoolView() {
             Model Pool Infrastructure
           </h1>
           <p className="text-xs sm:text-[13px] text-stone-600 mt-1 max-w-2xl leading-relaxed">
-            Cortex automatically selects the most suitable available model based on task requirements, capability, availability, and efficiency.
+            Ajentra AI automatically selects the most suitable available model based on task requirements, capability, availability, and efficiency.
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export default function ModelPoolView() {
             Provider-Independent Execution & Zero Manual Switching
           </div>
           <p className="text-stone-600 leading-relaxed">
-            You do not need to choose a model for every prompt. When a query is submitted, Cortex evaluates complexity, retrieval needs, reasoning depth, and latency constraints to route subtasks dynamically across your active model pool.
+            You do not need to choose a model for every prompt. When a query is submitted, Ajentra AI evaluates complexity, retrieval needs, reasoning depth, and latency constraints to route subtasks dynamically across your active model pool.
           </p>
         </div>
       </div>

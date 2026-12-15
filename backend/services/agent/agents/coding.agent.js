@@ -26,7 +26,7 @@ ${state.prompt}
     const intent = (intentRes.content || "").trim()
     if (intent == "CODE_GENERATION") {
         const prompt=`
-        You are CortexAI Coding Agent.
+        You are Ajentra AI Coding Agent.
 
 Generate the requested project.
 

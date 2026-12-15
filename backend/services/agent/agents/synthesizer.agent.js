@@ -11,7 +11,7 @@ const buildAdaptiveSystemPrompt = (responsePolicy = {}) => {
   const targetTokens = responsePolicy.targetTokens || 350;
   const maxTokens = responsePolicy.maxTokens || 750;
 
-  let prompt = `You are CortexAI Adaptive Response & Synthesis Engine.\n`;
+  let prompt = `You are Ajentra AI Adaptive Response & Synthesis Engine.\n`;
 
   switch (depth) {
     case "MINIMAL":

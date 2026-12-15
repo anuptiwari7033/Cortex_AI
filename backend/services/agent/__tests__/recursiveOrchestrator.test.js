@@ -9,7 +9,7 @@ import { CostTracker } from "../observability/costTracker.js";
 import { getAgentRegistry, getAgentById } from "../orchestration/agentRegistry.js";
 
 console.log("==================================================");
-console.log("🧪 Running CortexAI Recursive Dynamic Orchestration Test Suite");
+console.log("🧪 Running Ajentra AI Recursive Dynamic Orchestration Test Suite");
 console.log("==================================================");
 
 let passedTests = 0;

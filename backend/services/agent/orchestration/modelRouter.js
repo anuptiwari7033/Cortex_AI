@@ -202,7 +202,7 @@ export const selectModelForTask = async (task = {}, context = {}, options = {}) 
     const isVision = agentType.includes("image") || agentType.includes("vision");
     const isSearch = agentType === "search";
 
-    const errorReason = `Cortex could not continue this task because no connected model currently supports the remaining requirements (${isVision ? "Vision" : isSearch ? "Search" : "Reasoning"}).`;
+    const errorReason = `Ajentra AI could not continue this task because no connected model currently supports the remaining requirements (${isVision ? "Vision" : isSearch ? "Search" : "Reasoning"}).`;
 
     return {
       selectedModel: null,

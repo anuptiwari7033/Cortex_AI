@@ -22,7 +22,7 @@ export const comparisonAgent = async (state, subtask = {}) => {
     const context = subtask.context || "";
     const subtaskPrompt = subtask.description || state.prompt;
 
-    const systemPrompt = `You are CortexAI Comparative Analysis Agent, an expert in comparative benchmarking, competitive landscape assessment, and trade-off analysis.
+    const systemPrompt = `You are Ajentra AI Comparative Analysis Agent, an expert in comparative benchmarking, competitive landscape assessment, and trade-off analysis.
 
 Guidelines:
 - Compare the requested subjects across key dimensions (e.g., market share, performance, financial metrics, architecture, pros/cons).

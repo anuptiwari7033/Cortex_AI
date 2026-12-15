@@ -33,7 +33,7 @@ import { ExecutionTree } from "../orchestration/executionTree.js";
 import { ResearchCancelledError, cancelExecution, isExecutionCancelled } from "../orchestration/cancellationManager.js";
 
 console.log("==================================================");
-console.log("🧪 Running CortexAI Multi-Provider & Continuity Test Suite");
+console.log("🧪 Running Ajentra AI Multi-Provider & Continuity Test Suite");
 console.log("==================================================");
 
 let passedTests = 0;
@@ -213,7 +213,7 @@ async function runTests() {
 
   const continuationPacket = buildContinuationContext(taskNode3, memory, "Gemini reached rate limit; continuing seamlessly.");
 
-  assert(continuationPacket.includes("[CORTEX CONTINUITY CHECKPOINT]"), "Continuation packet must contain checkpoint header");
+  assert(continuationPacket.includes("[AJENTRA CONTINUITY CHECKPOINT]"), "Continuation packet must contain checkpoint header");
   assert(continuationPacket.includes("Route Structure"), "Continuation packet must contain previous completed work");
   assert(continuationPacket.includes("Token Logic"), "Continuation packet must contain token validation milestone");
   assert(continuationPacket.includes("Error Handling & Tests"), "Continuation packet must specify remaining requirements");
@@ -224,12 +224,12 @@ async function runTests() {
     "claude",
     taskNode3.description,
     continuationPacket,
-    "You are CortexAI Software Engineering Agent."
+    "You are Ajentra AI Software Engineering Agent."
   );
 
   assert(Array.isArray(adaptedMessages), "Adapted prompt must return message structure");
   assert(adaptedMessages.length === 2, "Must contain SystemMessage and HumanMessage");
-  assert(adaptedMessages[1].content.includes("CORTEX CONTINUITY CHECKPOINT"), "Prompt must deliver structured notebook state");
+  assert(adaptedMessages[1].content.includes("AJENTRA CONTINUITY CHECKPOINT"), "Prompt must deliver structured notebook state");
 
   // ---------------- SCENARIO 11: Trust Verification Works After Switching ----------------
   console.log("\n--- SCENARIO 11: Trust Evaluation on Replacement Model Output ---");
@@ -256,7 +256,7 @@ All JWT edge cases covered with test suite.
   });
 
   assert(res12.hasCompatibleModel === false, "Must flag hasCompatibleModel = false");
-  assert(res12.rationale.includes("Cortex could not continue this task"), "Must return helpful user message without leaking raw errors");
+  assert(res12.rationale.includes("Ajentra AI could not continue this task"), "Must return helpful user message without leaking raw errors");
 
   // ---------------- SCENARIO 13: Strict User Key Isolation (User A != User B) ----------------
   console.log("\n--- SCENARIO 13: User Credential Security & Strict Key Isolation ---");

@@ -1,8 +1,8 @@
-# CortexAI 🧠⚡
+# Ajentra AI 🧠⚡
 
 <div align="center">
 
-![CortexAI Banner](https://img.shields.io/badge/CortexAI-Autonomous%20Multi--Agent%20Platform-4F46E5?style=for-the-badge&logo=openai&logoColor=white)
+![Ajentra AI Banner](https://img.shields.io/badge/Ajentra%20AI-Autonomous%20Multi--Agent%20Platform-4F46E5?style=for-the-badge&logo=openai&logoColor=white)
 
 [![Vite](https://img.shields.io/badge/Vite-8.0+-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![React](https://img.shields.io/badge/React-19.0+-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactjs.org/)
@@ -24,9 +24,9 @@
 
 ## 📌 Project Overview
 
-**CortexAI** is a full-stack, enterprise-grade AI intelligence system engineered to surpass traditional single-prompt chatbots. Utilizing an **Adaptive Recursive Orchestrator**, CortexAI assesses task complexity, decomposes requests into hierarchical dependency trees, dynamically assigns the lowest-cost capable LLM for each atomic leaf task, passes scoped working memory across dependencies, verifies result trustworthiness, and synthesizes structured executive outputs with live telemetry and interactive code artifacts.
+**Ajentra AI** *(formerly CortexAI)* is a full-stack, enterprise-grade AI intelligence system engineered to surpass traditional single-prompt chatbots. Utilizing an **Adaptive Recursive Orchestrator**, Ajentra AI assesses task complexity, decomposes requests into hierarchical dependency trees, dynamically assigns the lowest-cost capable LLM for each atomic leaf task, passes scoped working memory across dependencies, verifies result trustworthiness, and synthesizes structured executive outputs with live telemetry and interactive code artifacts.
 
-Whether analyzing complex corporate balance sheets, conducting deep multi-source web research, generating executable web components with live iframe sandboxes, or processing document PDFs, CortexAI orchestrates specialized domain agents autonomously.
+Whether analyzing complex corporate balance sheets, conducting deep multi-source web research, generating executable web components with live iframe sandboxes, or processing document PDFs, Ajentra AI orchestrates specialized domain agents autonomously.
 
 ---
 

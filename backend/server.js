@@ -1,9 +1,12 @@
+import dotenv from "dotenv";
 import { fork } from "child_process";
 import path from "path";
 import { fileURLToPath } from "url";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+
+dotenv.config({ path: path.resolve(__dirname, ".env") });
 
 const commonEnv = {
   ...process.env,
@@ -21,7 +24,7 @@ const microservices = [
 ];
 
 console.log("==================================================");
-console.log("🚀 Starting Cortex AI Unified Backend (Monolith)...");
+console.log("🚀 Starting Ajentra AI Unified Backend (Monolith)...");
 console.log("==================================================");
 
 microservices.forEach((service) => {

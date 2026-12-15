@@ -1,7 +1,7 @@
 {
-  "name": "cortexai",
+  "name": "ajentra-ai",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Cortex AI monorepo root"
+  "description": "Ajentra AI monorepo root"
 }

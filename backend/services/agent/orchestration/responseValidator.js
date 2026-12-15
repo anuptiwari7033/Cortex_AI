@@ -83,7 +83,7 @@ export const validateAndRefineResponse = async ({
 
   console.log(`[ResponseValidator] Policy violation detected: ${violation.reason}. Initiating semantic compression...`);
 
-  const compressionSystemPrompt = `You are CortexAI Response Compression & Refinement Engine.
+  const compressionSystemPrompt = `You are Ajentra AI Response Compression & Refinement Engine.
 Your task is to refine and condense a verbose draft answer into a clean, direct, high-quality response strictly matching the assigned response policy.
 
 ASSIGNED POLICY:

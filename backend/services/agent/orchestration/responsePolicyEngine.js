@@ -1,5 +1,5 @@
 /**
- * Adaptive Response Policy Engine for CortexAI
+ * Adaptive Response Policy Engine for Ajentra AI
  * 
  * Separates Task Complexity (execution resources/reasoning) from
  * Response Complexity (depth, structure, token budget the user needs).

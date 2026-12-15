@@ -143,7 +143,7 @@ export default function MessageBubble({
               <Sparkles size={13} />
             </div>
             <span className="text-xs font-semibold text-slate-900 tracking-tight font-sans">
-              Cortex Consensus Cluster
+              Ajentra Consensus Cluster
             </span>
           </div>
         </div>
@@ -329,7 +329,7 @@ export default function MessageBubble({
                 const url = URL.createObjectURL(blob);
                 const a = document.createElement("a");
                 a.href = url;
-                a.download = `cortex_spec_${Date.now()}.md`;
+                a.download = `ajentra_spec_${Date.now()}.md`;
                 a.click();
               }}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-stone-50 hover:bg-orange-50/60 border border-stone-200 hover:border-orange-200 text-xs font-mono font-medium text-slate-700 hover:text-orange-600 transition-colors cursor-pointer"
