@@ -148,8 +148,8 @@ Whether analyzing complex corporate balance sheets, conducting deep multi-source
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/aryansharma-prog/cortexai.git
-cd cortexai
+git clone https://github.com/anuptiwari7033/Cortex_AI.git
+cd Cortex_AI
 ```
 
 ---
@@ -197,8 +197,11 @@ npm run dev
 Run the recursive dynamic orchestration test suite:
 
 ```bash
-cd backend/services/agent
-node __tests__/recursiveOrchestrator.test.js
+# install the shared and service dependencies first
+cd backend && npm install
+cd services/agent && npm install
+
+for t in __tests__/*.test.js; do node "$t"; done
 ```
 
 ---
@@ -218,6 +221,14 @@ node __tests__/recursiveOrchestrator.test.js
 - **Dual Session Authentication**: Supports both secure `HttpOnly` cookies and `Authorization: Bearer <sessionId>` headers for cross-origin deployment resilience.
 - **Secure Sandbox**: Monaco live preview runs in an isolated `iframe` with `sandbox="allow-scripts"` to prevent parent-window pollution.
 - **Real-Time Task Abort**: In-flight HTTP requests and background agent DAG loops are linked via unique execution IDs for clean teardown upon user cancellation.
+
+---
+
+## 👥 Team
+
+- [Aryan Sharma](https://github.com/aryansharma-prog)
+- [Ashish Tiwari](https://github.com/ashish-tiwari-12)
+- [Anup Tiwari](https://github.com/anuptiwari7033): frontend and backend services
 
 ---
 
